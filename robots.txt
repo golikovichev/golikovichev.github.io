@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://golikovichev.github.io/noeta-guides/sitemap.xml
+Sitemap: https://golikovichev.github.io/sitemap.xml
